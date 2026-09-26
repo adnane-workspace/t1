@@ -107,18 +107,6 @@ nvm use 18
 - Run the installer
 - Set password for postgres user (default: postgres)
 
-**macOS:**
-```bash
-brew install postgresql@14
-brew services start postgresql@14
-```
-
-**Linux (Ubuntu):**
-```bash
-sudo apt update
-sudo apt install postgresql postgresql-contrib
-sudo systemctl start postgresql
-```
 
 ### 3. Create the Database
 
