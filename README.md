@@ -1,33 +1,4 @@
-# Product CRUD Application
 
-A modern, full-stack CRUD (Create, Read, Update, Delete) application for managing products. Built with React, Express, PostgreSQL, and Prisma ORM.
-
-## Features
-
-- **Dashboard**: View statistics (total products, categories, stock quantity, stock value)
-- **Product Management**: Full CRUD operations on products
-- **Search & Filter**: Search products by name or category, filter by category
-- **Modern UI**: Responsive design with Tailwind CSS
-- **Toast Notifications**: User feedback for all actions
-- **Validation**: Both frontend and backend data validation
-- **Error Handling**: Centralized error handling with proper HTTP status codes
-
-## Tech Stack
-
-### Frontend
-- React 18 with Vite
-- Tailwind CSS
-- React Router
-- Axios
-- Lucide React (icons)
-- React Toastify
-
-### Backend
-- Node.js
-- Express.js
-- Prisma ORM
-- PostgreSQL
-- Express Validator
 
 ## Project Structure
 
@@ -77,6 +48,7 @@ A modern, full-stack CRUD (Create, Read, Update, Delete) application for managin
     ├── .env
     └── package.json
 ```
+<<<<<<< HEAD
 
 ## Prerequisites
 
@@ -309,3 +281,5 @@ npx prisma migrate reset
 ## License
 
 ISC
+=======
+>>>>>>> cca79974fd383c1f03c6cf6a8c897babc3ad9f97
